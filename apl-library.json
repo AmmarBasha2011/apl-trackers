@@ -1,20 +1,20 @@
 {
-  "name": "trackers",
-  "package": "trackers",
-  "version": "1.0.0",
-  "title": "مكتبة trackers — مكتبة trackers للغة APL للغة APL",
-  "description": "مكتبة trackers للغة APL. كلمات عربية للغة APL تلف حزمة trackers.",
-  "entry": "trackers_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "trackers"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "trackers"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-trackers"
+ "name": "trackers",
+ "package": "trackers",
+ "version": "1.0.0",
+ "title": "مكتبة trackers للغة APL",
+ "description": "مكتبة trackers للغة APL. كلمات عربية للغة APL تلف حزمة trackers.",
+ "entry": "trackers_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "trackers"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "trackers"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-trackers"
 }
